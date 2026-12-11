@@ -23,6 +23,7 @@ function App() {
                 </ProtectedRoute>
               }
             />
+            /*router*/
             <Route path="*" element={<Navigate to="/students" replace />} />
           </Routes>
         </main>
