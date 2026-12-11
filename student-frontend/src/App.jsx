@@ -5,7 +5,7 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Students from "./pages/Students";
-
+/*this code is used for navigate*/
 function App() {
   return (
     <AuthProvider>
